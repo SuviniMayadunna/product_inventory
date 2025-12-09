@@ -9,25 +9,6 @@
     <!-- Main JS -->
     <script src="assets/js/main.js"></script>
     
-    <script>
-        // Logout functionality
-        document.getElementById('logoutBtn')?.addEventListener('click', async function(e) {
-            e.preventDefault();
-            
-            if (confirm('Are you sure you want to logout?')) {
-                Utils.showLoader();
-                const result = await API.users.logout();
-                
-                if (result.success) {
-                    window.location.href = 'login.php';
-                } else {
-                    Utils.hideLoader();
-                    Utils.showToast('Logout failed', 'danger');
-                }
-            }
-        });
-    </script>
-    
     <?php if (isset($extraJS)) echo $extraJS; ?>
 </body>
 </html>
