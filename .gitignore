@@ -1,0 +1,46 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Upload directories (keep structure, ignore files)
+uploads/products/*
+!uploads/products/.gitkeep
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Cache
+cache/
+
+# Config (if contains sensitive data)
+# config/config.php
+
+# Backup files
+*.sql.bak
+*.backup
+backup/

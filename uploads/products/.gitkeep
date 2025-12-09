@@ -1,0 +1,2 @@
+# This file keeps the products upload directory in git
+# Actual uploaded files are ignored by .gitignore
