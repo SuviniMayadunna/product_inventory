@@ -339,46 +339,46 @@ The application is fully responsive and works perfectly on:
 ### Desktop View
 
 #### 1. Login Page
-![Login Page](screenshots/desktop-login.png)
+![Login Page](screenshots/desktop_login.png)
 *Centered login card with form validation and "Remember Me" option*
 
-#### 2. Dashboard
-![Dashboard](screenshots/desktop-dashboard.png)
-*Statistics cards, Chart.js visualizations, and recent products table*
+#### 2. Dashboard (Dark Mode)
+![Dashboard](screenshots/desktop_darkmode_dashboard.png)
+*Statistics cards, Chart.js visualizations, and recent products table in dark theme*
 
 #### 3. Products List
-![Products List](screenshots/desktop-products.png)
+![Products List](screenshots/desktop_productList.png)
 *Responsive table with search, filter, sort, and pagination*
 
 #### 4. Add Product
-![Add Product](screenshots/desktop-add-product.png)
+![Add Product](screenshots/desktop_addProduct.png)
 *Form with multiple image upload and drag & drop support*
 
 #### 5. Edit Product
-![Edit Product](screenshots/desktop-edit-product.png)
+![Edit Product](screenshots/desktop_editProduct.png)
 *Pre-filled form showing existing images with delete option*
 
 #### 6. View Product Details
-![View Product](screenshots/desktop-view-product.png)
+![View Product](screenshots/desktop_viewProduct.png)
 *Beautiful detail page with image carousel and badges*
 
-#### 7. User Profile
-![Profile Page](screenshots/desktop-profile.png)
-*Profile management with picture upload and password change*
+#### 7. Delete Product Confirmation
+![Delete Product](screenshots/desktop_deleteProduct.png)
+*Modal confirmation dialog for product deletion*
 
-#### 8. Dark Mode
-![Dark Mode](screenshots/desktop-dark-mode.png)
-*Complete dark theme with persistent localStorage*
+#### 8. User Profile
+![Profile Page](screenshots/desktop_myprofileChange.png)
+*Profile management with picture upload and password change*
 
 ### Mobile View
 
 #### 9. Mobile Dashboard
-![Mobile Dashboard](screenshots/mobile-dashboard.png)
-*Fully responsive mobile-first design*
+![Mobile Dashboard](screenshots/mobile_dashboard.png)
+*Fully responsive mobile-first design with stacked cards*
 
-#### 10. Mobile Products
-![Mobile Products](screenshots/mobile-products.png)
-*Touch-optimized product cards on mobile devices*
+#### 10. Mobile Profile
+![Mobile Profile](screenshots/mobile_myProfile.png)
+*Touch-optimized profile page on mobile devices*
 
 ---
 
@@ -441,7 +441,7 @@ This project is open-source and available under the MIT License.
 
 ## 👨‍💻 Developer
 
-Built with ❤️ by Your Team
+Suvini Mayadunna
 
 ## 🤝 Contributing
 
